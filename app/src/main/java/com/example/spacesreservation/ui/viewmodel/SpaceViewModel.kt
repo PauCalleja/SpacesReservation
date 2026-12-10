@@ -1,4 +1,4 @@
-package com.example.spacesreservation.ui.screen.space
+package com.example.spacesreservation.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import com.example.spacesreservation.data.Space
